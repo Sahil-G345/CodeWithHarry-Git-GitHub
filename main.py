@@ -1,6 +1,5 @@
 import numpy as np
 import pandas as pd
 
-data = pd.read_csv('data.csv')
-print(data.head())
-print(data.describe())
+data = pd.read_csv('sales.csv')
+print(data.dtypes)
